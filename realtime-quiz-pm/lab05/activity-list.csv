@@ -1,0 +1,21 @@
+id,name,work_package,predecessors,relationship,lag_days,owner,note
+A01,Write and sign the project charter,1.1.1,,,0,PM,signed charter
+A02,Build the WBS and schedule baseline,1.1.2,A01,FS,0,PM,plan approved
+A03,Set up repository and CI,1.2.1,A02,FS,0,S2,CI green
+A04,Design schema and migrations,1.2.2,A03,FS,0,S1,migration applies
+A05,Implement login and JWT,1.2.3,A04,FS,0,S1,login returns token
+A06,Implement quiz REST API,1.3.1,A04,FS,0,S2,API tests pass
+A07,Build quiz editor pages,1.3.2,A06,SS,3,S4,starts once JSON contract agreed; quiz saves
+A08,Design session state machine,1.4.1,A04,FS,0,S1,diagram reviewed
+A09,Implement session registry and join,1.4.1,A08,FS,0,S1,join by code works
+A10,Implement question timer,1.4.1,A09,FS,0,S1,server closes question
+A11,Implement WebSocket client library,1.4.2,A10,FS,0,S3,client receives events
+A12,Implement scoring and leaderboard,1.5.1,A10,FS,0,S2,scores correct
+A13,Build host console page,1.4.3,"A05,A11",FS,0,S3,host runs a session
+A14,Build student play page,1.4.4,"A05,A11",FS,0,S4,phone can answer
+A15,Implement results and CSV export,1.5.2,A12,FS,0,S2,CSV downloads
+A16,Test and harden the application,1.6.1,"A06,A07,A13,A14,A15",FS,0,S1,tests pass
+A17,Load test with 100 students,1.6.1,A16,FS,0,S2,load report
+A18,Deploy on the VPS,1.6.2,A16,FS,0,S3,app online; EXTERNAL: IT provides VPS
+A19,Write user guide and pilot script,1.6.3,A16,FF,0,S4,guide cannot finish before testing does
+A20,Run the pilot with 50 students,1.6.3,"A17,A18,A19",FS,5,PM,5-day visible schedule reserve

@@ -1,0 +1,5 @@
+id,name,criterion,week,predecessors
+M1,Plan approved,sponsor signs baseline,2,A02
+M2,MVP runs end to end,phone answers before server closes question,10,"A13,A14"
+M3,Ready for pilot,100-student load test passes on VPS,13,"A17,A18"
+M4,Pilot done,50 students played and results exported,14,A20
