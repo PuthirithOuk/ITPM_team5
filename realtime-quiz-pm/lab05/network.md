@@ -1,4 +1,4 @@
-# Lab-05 network diagram (precedence network)
+# Lab-05 network diagram (Task 3)
 
 ```mermaid
 flowchart LR
@@ -36,7 +36,7 @@ flowchart LR
   A04 ==> A08
   A08 ==> A09
   A09 ==> A10
-  A10 == "SS+8" ==> A11
+  A10 -- "SS+8" --> A11
   A10 --> A12
   A05 --> A13
   A11 ==> A13
@@ -55,12 +55,14 @@ flowchart LR
   A18 --> A21
   A19 ==> A21
   A20 --> A21
-  A21 == "FS+5" ==> A22
+  A21 -- "FS+5" --> A22
   A22 ==> Z
   classDef critical fill:#ffd6d6,stroke:#c00000,stroke-width:3px,color:#000
   class A01,A02,A03,A04,A08,A09,A10,A11,A13,A19,A21,A22 critical
 ```
 
-**Legend:** red box and thick arrow = critical path. Arrows without a label are finish-to-start (FS) with no lag.
+**Critical path:** A01 → A02 → A03 → A04 → A08 → A09 → A10 → A11 → A13 → A19 → A21 → A22.
 
-**Critical path:** A01 → A02 → A03 → A04 → A08 → A09 → A10 → A11 → A13 → A19 → A21 → A22 = 63 working days of activities, plus the 5-day reserve (FS+5) before the pilot = 68 days.
+**Duration:** 68 working days, including the 5-day FS+5 reserve before A22. The path has 62 days of rounded activity durations, plus 1 day from the A10→A11 SS+8 relationship (A10 lasts 7 days, while A11 starts 8 days after A10 starts), plus the 5-day reserve.
+
+**External dependency:** A20 requires IT to provide the VPS. The activity list records this in A20's note; it is not a separate timed activity in the current CPM.
