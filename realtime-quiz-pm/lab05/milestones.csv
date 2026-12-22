@@ -1,5 +1,5 @@
 id,name,criterion,week,predecessors
-M1,Plan approved,sponsor signs baseline,2,A02
-M2,MVP runs end to end,phone answers before server closes question,10,"A13,A14"
-M3,Ready for pilot,100-student load test passes on VPS,13,"A17,A18"
-M4,Pilot done,50 students played and results exported,14,A20
+M1,Plan approved,sponsor signs charter and baseline,2,A02
+M2,MVP session runs end to end,phone answers before the server timer closes the question,10,"A10,A11,A13,A14"
+M3,Ready for pilot,load test with 100 simulated students passes on the VPS,13,"A19,A20"
+M4,Pilot done,50 students play one session and results are exported,14,A22
