@@ -1,0 +1,11 @@
+ID,Risk,P,Impact,EMV
+R1,Spring Boot 4 learning curve,0.5,=40*5,=C2*D2
+R2,WebSocket blocked by campus proxy,0.3,=20*5,=C3*D3
+R3,Load test with 100 students fails,0.4,=30*5,=C4*D4
+R4,VPS resized to 8 GB for the pilot,0.4,=2*25,=C5*D5
+R5,A student leaves; lecturer covers,0.2,=10*20,=C6*D6
+Contingency,,,,=SUM(E2:E6)
+Cost estimate,,,,4000
+Cost baseline,,,,=E8+E7
+Management reserve,,,,=ROUND(E9*0.1;0)
+Project budget,,,,=E9+E10
